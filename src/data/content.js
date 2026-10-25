@@ -74,7 +74,7 @@ export const stats = [
   { value: "04", label: "Core domains" },
   { value: "02", label: "Products shipped" },
   { value: "20+", label: "Technologies" },
-  { value: "B.Tech", label: "CSE, 2025" },
+  { value: "B.Tech", label: "CSE, 2026" },
 ];
 
 export const marqueeItems = [
@@ -242,7 +242,7 @@ export const journey = {
   education: [
     {
       title: "B.Tech in Computer Science & Engineering",
-      year: "2023 — 2025",
+      year: "2023 — 2026",
       description:
         "Completed a Bachelor's degree in Computer Science & Engineering with a focus on backend systems and databases.",
     },
