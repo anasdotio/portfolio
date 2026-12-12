@@ -9,9 +9,9 @@ const Process = () => (
     title={process.title}
     description={process.description}
   >
-    <div className="grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-5">
+    <ol className="grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-5">
       {process.steps.map((step, i) => (
-        <Reveal key={step.title} delay={i * 0.08} className="h-full">
+        <Reveal as="li" key={step.title} delay={i * 0.08} className="h-full">
           <div className="group relative h-full">
             {/* connector line */}
             {i < process.steps.length - 1 && (
@@ -34,7 +34,7 @@ const Process = () => (
           </div>
         </Reveal>
       ))}
-    </div>
+    </ol>
   </Section>
 );
 

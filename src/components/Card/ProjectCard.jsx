@@ -14,7 +14,11 @@ const ProjectCard = ({
   index = 0,
 }) => (
   <Reveal delay={index * 0.1} className="h-full">
-    <SpotlightCard className="surface group flex h-full flex-col">
+    <SpotlightCard
+      as="article"
+      aria-labelledby={`project-${number}-title`}
+      className="surface group flex h-full flex-col"
+    >
       {/* preview */}
       <div className="relative aspect-[16/10] overflow-hidden">
         {image ? (
@@ -43,7 +47,10 @@ const ProjectCard = ({
       <div className="flex flex-1 flex-col p-6 sm:p-7">
         <div className="flex items-start gap-4">
           <span className="index-num shrink-0">{number}</span>
-          <h3 className="text-lg font-semibold leading-snug tracking-tight text-bone-100 sm:text-xl">
+          <h3
+            id={`project-${number}-title`}
+            className="text-lg font-semibold leading-snug tracking-tight text-bone-100 sm:text-xl"
+          >
             {title}
           </h3>
         </div>

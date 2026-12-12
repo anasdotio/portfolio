@@ -15,7 +15,11 @@ const Section = ({
   aside = null,
   statement = null,
 }) => (
-  <section id={id} className={`relative px-5 py-24 sm:px-8 ${className}`}>
+  <section
+    id={id}
+    aria-labelledby={`${id}-heading`}
+    className={`relative px-5 py-24 sm:px-8 ${className}`}
+  >
     <div className="mx-auto max-w-6xl">
       {/* alignment marks — the crosshairs the reference layouts use to
           register a header against the page grid */}
@@ -47,7 +51,10 @@ const Section = ({
         )}
 
         {statement ? (
-          <h2 className="display mt-5 text-4xl text-bone-100 sm:text-5xl">
+          <h2
+            id={`${id}-heading`}
+            className="display mt-5 text-4xl text-bone-100 sm:text-5xl"
+          >
             {statement.map((line, i) => (
               <span
                 key={line}
@@ -60,6 +67,7 @@ const Section = ({
         ) : (
           <div className="mt-4 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
             <h2
+              id={`${id}-heading`}
               className={`display text-bone-100 ${
                 titleSize === "lg"
                   ? "text-4xl sm:text-5xl"

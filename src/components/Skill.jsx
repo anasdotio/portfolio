@@ -18,7 +18,11 @@ const Skill = () => (
         const Icon = iconMap[group.icon];
         return (
           <Reveal key={group.category} delay={i * 0.08} className="h-full">
-            <SpotlightCard className="surface h-full p-6 transition-transform duration-300 hover:-translate-y-1.5">
+            <SpotlightCard
+              as="article"
+              aria-labelledby={`skill-${group.category.toLowerCase()}-heading`}
+              className="surface h-full p-6 transition-transform duration-300 hover:-translate-y-1.5"
+            >
               <div className="flex items-start justify-between gap-3">
                 <span className="inline-flex h-12 w-12 items-center justify-center rounded-xl border border-ember-500/25 bg-ember-500/10 text-ember-300 transition-transform duration-300 group-hover:scale-105">
                   <Icon className="h-5 w-5" />
@@ -28,7 +32,10 @@ const Skill = () => (
                 </span>
               </div>
 
-              <h3 className="mt-6 text-lg font-semibold text-bone-100">
+              <h3
+                id={`skill-${group.category.toLowerCase()}-heading`}
+                className="mt-6 text-lg font-semibold text-bone-100"
+              >
                 {group.category}
               </h3>
               <p className="mt-2 min-h-10 text-sm leading-relaxed text-bone-500">

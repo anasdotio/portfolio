@@ -169,6 +169,7 @@ const Portrait = () => (
           alt={profile.cutout.alt}
           width={profile.cutout.width}
           height={profile.cutout.height}
+          fetchPriority="high"
           className="h-full w-full object-contain object-top"
           style={{
             filter:
@@ -183,6 +184,7 @@ const Portrait = () => (
 const HeroSection = () => (
   <section
     id="home"
+    aria-labelledby="home-heading"
     className="relative overflow-hidden px-4 pb-16 pt-24 sm:px-8 sm:pb-20 sm:pt-32"
   >
     {/* warm wash behind the hero */}
@@ -198,6 +200,7 @@ const HeroSection = () => (
       <div className="mt-12 grid items-center gap-12 md:mt-20 md:grid-cols-[1.05fr_0.95fr] md:gap-10 lg:mt-28 lg:gap-20">
         <div className="order-2 md:order-1">
           <motion.h1
+            id="home-heading"
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.06, ease }}

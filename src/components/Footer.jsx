@@ -26,10 +26,10 @@ const Footer = () => (
         </div>
 
         {/* quick links */}
-        <nav aria-label="Footer">
-          <h3 className="font-mono text-[10px] uppercase tracking-[0.18em] text-bone-500">
+        <nav aria-label="Footer navigation">
+          <h2 className="font-mono text-[10px] uppercase tracking-[0.18em] text-bone-500">
             Navigate
-          </h3>
+          </h2>
           <ul className="mt-5 space-y-3">
             {navItems.map((item) => (
               <li key={item.id}>
@@ -46,9 +46,9 @@ const Footer = () => (
 
         {/* connect */}
         <div>
-          <h3 className="font-mono text-[10px] uppercase tracking-[0.18em] text-bone-500">
+          <h2 className="font-mono text-[10px] uppercase tracking-[0.18em] text-bone-500">
             Connect
-          </h3>
+          </h2>
           <ul className="mt-5 space-y-3">
             <li>
               <a

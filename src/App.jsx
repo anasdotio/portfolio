@@ -20,10 +20,16 @@ const App = () => (
   // so it needs telling separately.
   <MotionConfig reducedMotion="user">
     <div className="relative min-h-screen bg-ink-950 text-bone-200">
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-ink-900 focus:px-4 focus:py-3 focus:text-bone-100"
+      >
+        Skip to content
+      </a>
       <Background />
       <Navbar />
 
-      <main>
+      <main id="main-content">
         <HeroSection />
         <Marquee />
         <About />

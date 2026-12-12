@@ -57,7 +57,10 @@ const Navbar = () => {
           : "border-b border-transparent"
       }`}
     >
-      <nav className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 sm:px-8">
+      <nav
+        aria-label="Primary"
+        className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 sm:px-8"
+      >
         <a
           href="#home"
           className="group flex items-center"
@@ -80,6 +83,7 @@ const Navbar = () => {
                     ? "text-bone-100"
                     : "text-bone-400 hover:text-bone-100"
                 }`}
+                aria-current={active === item.id ? "location" : undefined}
               >
                 {active === item.id && (
                   <motion.span
@@ -141,6 +145,7 @@ const Navbar = () => {
                         ? "bg-ember-500/10 text-bone-100"
                         : "text-bone-400"
                     }`}
+                    aria-current={active === item.id ? "location" : undefined}
                   >
                     {item.label}
                     <span className="font-mono text-[10px] text-bone-600">

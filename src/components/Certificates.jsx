@@ -15,7 +15,10 @@ const Certificates = () => (
       <div className="grid gap-5 md:grid-cols-2">
         {certificates.map((certificate, i) => (
           <Reveal key={`${certificate.name}-${certificate.issuer}`} delay={i * 0.08}>
-            <SpotlightCard className="surface flex h-full flex-col p-6">
+            <SpotlightCard
+              as="article"
+              className="surface flex h-full flex-col p-6"
+            >
               <div className="flex items-start justify-between gap-4">
                 <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-ember-500/25 bg-ember-500/10 text-ember-300">
                   <Award className="h-5 w-5" />

@@ -7,7 +7,10 @@ import { profile } from "../data/content";
  * the page.
  */
 const ClosingCta = () => (
-  <section className="relative overflow-hidden px-5 py-24 sm:px-8 sm:py-32">
+  <section
+    aria-labelledby="closing-cta-heading"
+    className="relative overflow-hidden px-5 py-24 sm:px-8 sm:py-32"
+  >
     <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_70%_100%_at_50%_100%,rgba(204,143,44,0.22),transparent_70%)]" />
 
     <div className="relative mx-auto max-w-4xl text-center">
@@ -22,6 +25,7 @@ const ClosingCta = () => (
       </motion.p>
 
       <motion.h2
+        id="closing-cta-heading"
         initial={{ opacity: 0, y: 26 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-80px" }}

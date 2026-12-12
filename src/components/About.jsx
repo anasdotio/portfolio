@@ -52,13 +52,20 @@ const About = () => (
       <div className="space-y-3">
         {about.principles.map((principle, i) => (
           <Reveal key={principle.title} delay={i * 0.08}>
-            <SpotlightCard className="surface p-6 transition-transform duration-300 hover:-translate-y-0.5">
+            <SpotlightCard
+              as="article"
+              aria-labelledby={`principle-${i + 1}-heading`}
+              className="surface p-6 transition-transform duration-300 hover:-translate-y-0.5"
+            >
               <div className="flex items-start gap-4">
                 <span className="index-num shrink-0">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <div>
-                  <h3 className="text-base font-semibold text-bone-100">
+                  <h3
+                    id={`principle-${i + 1}-heading`}
+                    className="text-base font-semibold text-bone-100"
+                  >
                     {principle.title}
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-bone-400">

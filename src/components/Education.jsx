@@ -22,7 +22,7 @@ const Timeline = ({ items, icon: Icon, accent }) => (
               <Icon className="h-3 w-3" />
             </span>
 
-            <SpotlightCard className="surface p-5">
+            <SpotlightCard as="article" className="surface p-5">
               <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-bone-500">
                 {item.year}
               </p>
