@@ -201,6 +201,16 @@ export const projects = [
   },
   {
     number: "02",
+    title: "FieldsNote",
+    description:
+      "A searchable developer documentation app with practical MDX guides for Node.js, TypeScript, Next.js, Prisma ORM, and local PostgreSQL setups.",
+    tech: ["Next.js", "TypeScript", "MDX", "Fuse.js"],
+    github: "https://github.com/anasdotio/docs-next",
+    demo: "https://fieldsnote.vercel.app/",
+    status: "Featured",
+  },
+  {
+    number: "03",
     title: "RAG AI Document Chatbox",
     description:
       "An intelligent document assistant that uses retrieval-augmented generation to search uploaded files and answer questions with grounded, conversational responses that cite their source.",
