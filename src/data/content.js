@@ -195,8 +195,9 @@ export const projects = [
     description:
       "An AI-powered interview report generator that analyses resumes against job descriptions to identify skill gaps, generate personalised interview questions, and build a 7-day adaptive preparation roadmap.",
     image: new URL("../assets/project2.jpg", import.meta.url).href,
-    tech: ["Node.js", "MongoDB", "Express.js", "React.js"],
+    tech: ["GenAI", "Node.js", "MongoDB", "Express.js", "React.js"],
     github: "https://github.com/anasdotio/Ai-Interview-Report-Generator",
+    demo: "https://ai-interview-report-generator-s0u3.onrender.com/",
     status: "Featured",
   },
   {

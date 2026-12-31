@@ -148,7 +148,7 @@ const Portrait = () => (
     initial={{ opacity: 0, scale: 0.96 }}
     animate={{ opacity: 1, scale: 1 }}
     transition={{ duration: 0.8, delay: 0.12, ease }}
-    className="relative mx-auto w-full max-w-[14rem] sm:max-w-sm"
+    className="relative mx-auto w-full max-w-[14rem] sm:max-w-sm md:-translate-y-8"
   >
     <div
       aria-hidden="true"
@@ -170,7 +170,7 @@ const Portrait = () => (
           width={profile.cutout.width}
           height={profile.cutout.height}
           fetchPriority="high"
-          className="h-full w-full object-contain object-top"
+          className="h-full w-full scale-105 object-contain object-top"
           style={{
             filter:
               "grayscale(1) contrast(1.16) brightness(0.95) sepia(0.55) saturate(1.25) hue-rotate(-14deg)",
@@ -197,7 +197,7 @@ const HeroSection = () => (
       {/* ---------- corner meta row ---------- */}
       <MetaRow />
 
-      <div className="mt-12 grid items-center gap-12 md:mt-20 md:grid-cols-[1.05fr_0.95fr] md:gap-10 lg:mt-28 lg:gap-20">
+      <div className="mt-12 grid items-center gap-12 md:mt-20 md:items-start md:grid-cols-[1.05fr_0.95fr] md:gap-10 lg:mt-28 lg:gap-20">
         <div className="order-2 md:order-1">
           <motion.h1
             id="home-heading"
