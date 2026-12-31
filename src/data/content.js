@@ -22,7 +22,7 @@ export const profile = {
   },
   // Full cutout on transparency for the larger responsive hero portrait.
   cutout: {
-    src: "https://ik.imagekit.io/ele6jv9sv/Personal/profile_image?updatedAt=1792561922860,
+    src: "https://ik.imagekit.io/ele6jv9sv/Personal/profile_image?updatedAt=1792561922860",
     alt: "Anas Khan",
     width: 761,
     height: 827,
